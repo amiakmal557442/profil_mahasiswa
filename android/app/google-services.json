@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1084405841060",
+    "project_id": "pemrograman-mobile-9aea2",
+    "storage_bucket": "pemrograman-mobile-9aea2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1084405841060:android:291aa3f40e6a870ac1fa31",
+        "android_client_info": {
+          "package_name": "com.example.pertemuan10"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDI9FPqDAxUSMN6CiX7CmANUNt483mGA5E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

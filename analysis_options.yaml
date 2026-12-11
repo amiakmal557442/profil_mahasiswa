@@ -1,0 +1,7 @@
+# ===== PRAKTIKUM 11 (Subbab 12.4.3): ATURAN ANALISIS STATIS & LINT =====
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    avoid_print: true
+    prefer_const_constructors: true
